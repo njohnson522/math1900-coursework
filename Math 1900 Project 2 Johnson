@@ -4,3 +4,8 @@
 //create function "countRoots function that a,b,c as parameters and calculates discrimiant"
 //add for loop
 //cout results
+#include <iostream>
+using namespace std;
+int countRoots( double a, double b, double c)
+{
+double discriminant = (b * b) - (4 * a * c);
