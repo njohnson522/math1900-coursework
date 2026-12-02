@@ -1,0 +1,6 @@
+/*Math 1900 Project 2 Johnson*/
+//set up the program "include the needed library, add using namespace std, create main func"
+//create the arrays "3 arrays that store a,b,c for 3 quadratic equations"
+//create function "countRoots function that a,b,c as parameters and calculates discrimiant"
+//add for loop
+//cout results
