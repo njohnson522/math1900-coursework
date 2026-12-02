@@ -6,8 +6,10 @@
 //cout results
 #include <iostream>
 using namespace std;
+// function to accept coefficients
 int countRoots( double a, double b, double c)
 {
+//Calculates discriminants
 double discriminant = (b * b) - (4 * a * c);
     if (discriminant > 0)
     {
@@ -24,16 +26,18 @@ double discriminant = (b * b) - (4 * a * c);
 }
 int main()
 {
+//sets arrays size
     const int SIZE = 3;
-
+//stores each coefficient
     double a[SIZE] = { 1, 1, 1 };
     double b[SIZE] = { 2, 4, 6 };
     double c[SIZE] = { 1, 3, 5 };
-
+//loops equations
     for (int i = 0; i < SIZE; i++)
     {
+// stores number of reel roots
         int roots = countRoots(a[i], b[i], c[i]);
-
+//prints equation 
         cout << "Equation " << i + 1 << ": "
             << a[i] << "x^2 + "
             << b[i] << "x + "
